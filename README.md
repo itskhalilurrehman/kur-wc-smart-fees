@@ -7,7 +7,7 @@ A WordPress Coding Standards (WPCS) compliant WooCommerce plugin demonstrating c
 - **Secure AJAX Checkout Toggle:** Uses `wp_localize_script()`, `check_ajax_referer()`, and WooCommerce session storage to trigger `update_checkout` cleanly.
 - **Custom SQL Audit Table (`KUR_WCSF_DB`):** Creates `{$wpdb->prefix}kur_wcsf_fee_logs` on activation and logs order fee snapshots when an order is placed. Only this plugin's fees are logged, once per order, even after payment retries.
 - **Classic and Block Checkout:** The priority option works in both, and HPOS support is declared.
-- **Included `phpcs.xml` Ruleset:** Ready to validate locally with `PHP_CodeSniffer` and `WordPress-Coding-Standards` before Codeable technical reviews.
+- **Included `phpcs.xml` Ruleset:** Ready to validate locally with `PHP_CodeSniffer` and `WordPress-Coding-Standards`.
 
 ## Changelog
 ### 1.1.0

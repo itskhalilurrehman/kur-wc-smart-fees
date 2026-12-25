@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <ruleset name="KUR WordPress Coding Standards">
-	<description>WPCS ruleset for Codeable portfolio plugins.</description>
+	<description>WPCS ruleset for KUR plugins.</description>
 
 	<file>.</file>
 	<exclude-pattern>*/vendor/*</exclude-pattern>
